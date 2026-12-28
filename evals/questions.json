@@ -1,0 +1,21 @@
+[
+  {"question": "moisturizer for very dry skin", "expected_ids": ["B0741STPRL", "B0147KM3ZI", "B08PSS11NS", "B01IAE1UVA", "B08XMBHL8C", "B004TS9ZXW"]},
+  {"question": "shampoo for oily hair", "expected_ids": ["B08W3WQPV2", "B08DM6RH88"]},
+  {"question": "something to stop my hair from frizzing", "expected_ids": ["B00WAOH7NW", "B06ZZ69D2S", "B00E3Y5MCU", "B0876R1DP4", "B07CDYN5W8"]},
+  {"question": "make my lips less cracked in winter", "expected_ids": ["B017RPZG8Q", "B0B2QDXQ7T", "B08FKPLJFS"]},
+  {"question": "nail art kit", "expected_ids": ["B01LQ5PQB0", "B01DTCZM1W"]},
+  {"question": "sunscreen for my face", "expected_ids": ["B07SHZ1MF2", "B084YSKC7F", "B00G6KAQIE", "B01FSQ07OE"]},
+  {"question": "remove makeup gently", "expected_ids": ["B094CWDZMK", "B07TZ7P1BJ", "B08MCT8C27", "B01EIT0BUM", "B004DBS8KQ", "B01DI5M0XI", "B08415FNQ8"]},
+  {"question": "gift set for a woman who loves skincare", "expected_ids": ["B0B9JVXKLT", "B0BJ6J83XR", "B09K9JHDNX", "B071HF7M1T", "B08MVG9JJY"]},
+  {"question": "help with dark circles under my eyes", "expected_ids": ["B0B917RX76", "B084CTFH2F", "B07VNSNBMG", "B00NOFU1IY", "B07TTDGWTD"]},
+  {"question": "brush for applying foundation", "expected_ids": ["B078PJDX3L", "B018U5HKKY", "B007HU0BTQ", "B07YG4PRTN"]},
+  {"question": "acne spot treatment", "expected_ids": ["B07588ML8Q"]},
+  {"question": "natural deodorant", "expected_ids": ["B088DK9SXF", "B008PGMS9C", "B01LCTVPP6", "B0042L6A0W", "B08HWH55LX", "B094N6P643"]},
+  {"question": "hair growth serum", "expected_ids": ["B084MBQ45S", "B00ESGT1KM", "B08424XHT3", "B07G2JMXZD"]},
+  {"question": "false eyelashes", "expected_ids": ["B016PJO82A", "B0B68NKTC4", "B095XCL9GH", "B0B5XFVSXY", "B08CZBS396", "B09YLH7JMJ"]},
+  {"question": "body wash for sensitive skin", "expected_ids": ["B09B82KQNY", "B07MFQTQQZ", "B01HYN6G4Y"]},
+  {"question": "anti aging cream for wrinkles", "expected_ids": ["B07CTW9JRM", "B00L5LVICC", "B09Z354HDV", "B07CQ5M4D4", "B07FWC7Y1J"]},
+  {"question": "tool to curl hair", "expected_ids": ["B07HGBGVBC", "B08PY7X54J", "B08HGQT46C", "B08SKX1HY3", "B015X4I7G6", "B077HD8RC8"]},
+  {"question": "beard care for men", "expected_ids": ["B08Y74P56D", "B084CYD45C", "B01MTQ5C17", "B075TGZJR4", "B078DFV6X1", "B0BGQQKWWY"]},
+  {"question": "foot cream for cracked heels", "expected_ids": ["B07N9HVW58", "B000PKS7AU", "B00MKVAKXY", "B0796573J6", "B017BGJLBE"]}
+]

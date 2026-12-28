@@ -1,0 +1,24 @@
+{"id": "p1", "title": "TrailRunner Waterproof Running Shoes", "description": "Lightweight trail running shoe with a waterproof membrane and grippy outsole.", "category": "Shoes", "price": 89.99, "rating": 4.5}
+{"id": "p2", "title": "CityStride Road Running Shoes", "description": "Cushioned daily trainer for road running, breathable mesh upper.", "category": "Shoes", "price": 74.5, "rating": 4.3}
+{"id": "p3", "title": "Summit Pro Hiking Boots", "description": "Waterproof leather hiking boots with ankle support for rocky trails.", "category": "Shoes", "price": 149.0, "rating": 4.7}
+{"id": "p4", "title": "Breeze Slip-On Sneakers", "description": "Casual canvas slip-on sneakers for everyday wear.", "category": "Shoes", "price": 39.99, "rating": 4.1}
+{"id": "p5", "title": "AquaGuard Rain Jacket", "description": "Packable waterproof rain jacket with taped seams and a hood.", "category": "Outerwear", "price": 64.0, "rating": 4.4}
+{"id": "p6", "title": "Polar Down Winter Parka", "description": "Insulated down parka rated for cold winters, water-resistant shell.", "category": "Outerwear", "price": 229.0, "rating": 4.6}
+{"id": "p7", "title": "FleeceLite Quarter-Zip", "description": "Warm midlayer fleece, lightweight and quick drying.", "category": "Outerwear", "price": 45.0, "rating": 4.2}
+{"id": "p8", "title": "SoundWave Wireless Earbuds", "description": "Bluetooth earbuds with active noise cancellation and 24-hour battery case.", "category": "Electronics", "price": 79.99, "rating": 4.3}
+{"id": "p9", "title": "StudioMax Over-Ear Headphones", "description": "Over-ear noise cancelling headphones with 30-hour battery life.", "category": "Electronics", "price": 199.99, "rating": 4.6}
+{"id": "p10", "title": "PocketBeam Portable Speaker", "description": "Waterproof portable Bluetooth speaker for outdoors, 12-hour battery.", "category": "Electronics", "price": 49.99, "rating": 4.4}
+{"id": "p11", "title": "SwiftCharge 65W USB-C Charger", "description": "Compact fast charger for laptops and phones, two USB-C ports.", "category": "Electronics", "price": 35.99, "rating": 4.5}
+{"id": "p12", "title": "VisionPro 27-inch 4K Monitor", "description": "27-inch 4K IPS monitor with USB-C power delivery for laptops.", "category": "Electronics", "price": 329.0, "rating": 4.5}
+{"id": "p13", "title": "KeyFlow Mechanical Keyboard", "description": "Compact mechanical keyboard with hot-swappable switches and backlight.", "category": "Electronics", "price": 89.0, "rating": 4.4}
+{"id": "p14", "title": "ErgoGlide Wireless Mouse", "description": "Ergonomic wireless mouse with silent clicks and long battery life.", "category": "Electronics", "price": 29.99, "rating": 4.2}
+{"id": "p15", "title": "BrewMaster 12-Cup Coffee Maker", "description": "Programmable drip coffee maker with thermal carafe.", "category": "Kitchen", "price": 59.99, "rating": 4.3}
+{"id": "p16", "title": "PressPerfect French Press", "description": "Stainless steel double-wall French press, 34 oz.", "category": "Kitchen", "price": 32.0, "rating": 4.6}
+{"id": "p17", "title": "CrispAir 5-Quart Air Fryer", "description": "Air fryer with digital controls and dishwasher-safe basket.", "category": "Kitchen", "price": 79.0, "rating": 4.5}
+{"id": "p18", "title": "ChefEdge 8-inch Chef Knife", "description": "High-carbon stainless steel chef knife with ergonomic handle.", "category": "Kitchen", "price": 44.99, "rating": 4.7}
+{"id": "p19", "title": "HydroFlask-Style Insulated Bottle", "description": "Vacuum insulated water bottle keeps drinks cold 24 hours, 32 oz.", "category": "Outdoors", "price": 27.99, "rating": 4.6}
+{"id": "p20", "title": "TrekLite 2-Person Tent", "description": "Lightweight backpacking tent with waterproof rainfly, 4 lb.", "category": "Outdoors", "price": 179.0, "rating": 4.5}
+{"id": "p21", "title": "GlowTrail Headlamp", "description": "Rechargeable LED headlamp, 400 lumens, water resistant.", "category": "Outdoors", "price": 24.99, "rating": 4.4}
+{"id": "p22", "title": "ComfyNest Memory Foam Pillow", "description": "Cooling memory foam pillow for side and back sleepers.", "category": "Home", "price": 39.0, "rating": 4.2}
+{"id": "p23", "title": "PureAir HEPA Air Purifier", "description": "HEPA air purifier for rooms up to 300 sq ft, quiet sleep mode.", "category": "Home", "price": 119.0, "rating": 4.4}
+{"id": "p24", "title": "YogaFlex Non-Slip Mat", "description": "6mm thick non-slip yoga mat with carrying strap.", "category": "Fitness", "price": 29.0, "rating": 4.5}

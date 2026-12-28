@@ -1,0 +1,10 @@
+pytest -qfastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+anthropic>=0.40
+sentence-transformers>=3.0
+numpy>=1.26
+psycopg[binary]>=3.2
+pgvector>=0.3
+datasets>=2.20
+python-dotenv>=1.0
